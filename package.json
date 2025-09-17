@@ -1,0 +1,18 @@
+{
+  "name": "mfe-module-federation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:login": "cd packages/login && npm start",
+    "start:signup": "cd packages/signup && npm start",
+    "start:dashboard": "cd packages/dashboard && npm start",
+    "build:all": "cd packages/login && npm run build && cd ../signup && npm run build && cd ../dashboard && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
